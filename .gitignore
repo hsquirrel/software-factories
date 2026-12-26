@@ -41,7 +41,7 @@ test-results/
 
 # Personal tool settings
 .claude/settings.local.json
-_bmad/config.user.toml
+_bmad/**/*.user.toml
 
 # Editors and OS
 .idea/
